@@ -1,5 +1,12 @@
 # NanoCloud
 
+> [!WARNING]
+> **NanoCloud v3 is no longer developed.** This repository is kept as an archive of the PHP version and gets no new features or fixes.
+>
+> Use the latest NanoCloud instead: **https://github.com/nanocloud-app/nanocloud** ([latest release](https://github.com/nanocloud-app/nanocloud/releases/latest)).
+>
+> To move an existing v3 install, follow [Upgrading from NanoCloud v3](https://github.com/nanocloud-app/nanocloud/blob/main/docs/UPGRADING_FROM_V3.md). Don't use the v3 built-in updater for this: it can't install the new version.
+
 A minimal, fast, self-hosted cloud storage server with a modern, responsive interface. Upload, organize, and access your files from anywhere with an elegant web interface.
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
